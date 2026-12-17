@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #faf8f3;
+  --color-gold: #b59a70;
+  --color-forest: #24372f;
+  --color-charcoal: #222222;
+  --color-beige: #e9e2d8;
+  --color-ink: #4a453e;
+  --font-sans: var(--font-manrope), "Segoe UI", sans-serif;
+  --font-serif: var(--font-cormorant), "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #24372f;
+  color: #faf8f3;
+}
+
+:focus-visible {
+  outline: 2px solid #24372f;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 80;
+  background: #faf8f3;
+  color: #24372f;
+  padding: 0.75rem 1rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.lightbox {
+  width: min(1080px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  border: 0;
+  padding: 0;
+  background: #24372f;
+  color: #faf8f3;
+}
+
+.lightbox::backdrop {
+  background: rgba(24, 28, 26, 0.84);
+}
+
+input,
+select,
+textarea {
+  accent-color: #24372f;
+}
